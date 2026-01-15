@@ -29,4 +29,4 @@ This calculator helps you check your BMI and understand your weight category.
 
 1. Clone the repository:
    ```bash
-   git clone https://github.com/MSaad091/BMI-Calculator.git
+   git clone https://msaad091.github.io/BMI-Calculator/
